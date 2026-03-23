@@ -2,7 +2,7 @@ import Link from "next/link";
 
 const courses = [
   {
-    title: "웹 프론트엔드 마스터",
+    title: "웹 프론트엔드 마스터!!",
     desc: "HTML, CSS, JavaScript부터 React, Next.js까지 프론트엔드 개발의 모든 것",
     level: "입문",
     duration: "16주",
@@ -144,7 +144,7 @@ export default function Home() {
               코딩,
               <br />
               <span className="bg-gradient-to-r from-blue-600 to-cyan-500 bg-clip-text text-transparent">
-                제대로 배우자
+                제대로 배우자!!
               </span>
             </h1>
             <p className="mt-6 text-lg sm:text-xl text-gray-600 leading-relaxed">
